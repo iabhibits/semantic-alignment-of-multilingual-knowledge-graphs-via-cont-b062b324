@@ -3,3 +3,4 @@ scipy
 sentence-transformers>=2.2.2
 torch
 accelerate
+datasets
