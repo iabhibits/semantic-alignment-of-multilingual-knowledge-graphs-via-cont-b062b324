@@ -1,22 +1,27 @@
-# Minimal reproduction — arXiv:2601.00814
+# Reproduction — arXiv:2601.00814 (CIDER-LM)
 
-Cross-lingual ontology alignment via **contextualized vector projections**
-(the CIDER-LM method from *Semantic Alignment of Multilingual Knowledge Graphs
-via Contextualized Vector Projections*).
+Cross-lingual ontology alignment via **contextualized vector projections**, from
+*Semantic Alignment of Multilingual Knowledge Graphs via Contextualized Vector
+Projections*. The paper ships no public code; this repo reimplements the method
+end to end from the paper's description.
 
-## What it does
-
-Smallest configuration that still demonstrates the paper's core claim:
+## Pipeline
 
 ```
-verbalize entities -> LaBSE multilingual embeddings -> cosine similarity
-   -> Hungarian one-to-one assignment -> threshold filtering -> P/R/F1
+ontology ingestion
+  -> HermiT-style subclass reasoning enrichment   (config: hermit_reasoning)
+  -> natural-language verbalization               (config: verbalization)
+  -> contrastive fine-tuning of the encoder       (config: fine_tuning)
+  -> multilingual embeddings (LaBSE) + cosine similarity
+  -> type/domain constraint masking               (config: type_constraints)
+  -> Hungarian one-to-one assignment
+  -> mutual top-k confirmation                    (config: mutual_top_k)
+  -> threshold filtering
+  -> Precision / Recall / F1 vs. reference alignment
 ```
 
-It aligns a small bilingual (EN/DE) ontology of classes and compares three
-methods, reproducing the paper's central result that the verbalized
-multilingual-embedding pipeline beats a lexical string-match baseline on
-non-cognate cross-lingual labels (e.g. *River*/*Fluss*).
+Each component is a flag in `config.json`. Component ablations flip one flag,
+so every experiment runs the same command over different config.
 
 ## Run
 
@@ -24,7 +29,33 @@ non-cognate cross-lingual labels (e.g. *River*/*Fluss*).
 bash run.sh
 ```
 
-Outputs `EVAL.md` and `.openresearch/artifacts/{metrics,predictions}.json`.
+Installs deps, builds the dataset, runs the configured pipeline, writes
+`EVAL.md`, and renders charts into `images/`.
 
-- `data/ontology_en_de.json` — bilingual ontology + gold reference alignment
-- `align.py` — verbalization, embedding, matching, evaluation
+## Headline result
+
+Contextual multilingual embeddings beat lexical string matching on the
+cross-lingual class-matching task:
+
+![baseline vs CIDER-LM](images/baseline_vs_cider.png)
+
+| Method | Precision | Recall | F1 |
+|---|---|---|---|
+| String Match (baseline) | 0.50 | 0.24 | 0.32 |
+| **CIDER-LM (Full, LaBSE)** | **0.85** | **0.92** | **0.89** |
+
+The component ablation is flat at this small scale (a strong encoder saturates
+the easy gold pairs); see `report/report.md` for the full analysis.
+
+![ablation F1](images/ablation_f1.png)
+
+## Layout
+
+| Path | What |
+|---|---|
+| `align.py` | verbalization, embedding, fine-tuning, matching, evaluation |
+| `config.json` | component flags + encoder/threshold settings |
+| `data/build_ontology.py` | generates the OAEI-MultiFarm-style EN/DE ontology |
+| `make_charts.py` | renders the result charts from `results.json` |
+| `report/report.md` | full reproduction report |
+| `images/` | result charts |
