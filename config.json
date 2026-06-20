@@ -1,0 +1,14 @@
+{
+  "_comment": "Pipeline configuration. Ablation experiments are produced by toggling these flags on child branches (vary CODE/CONFIG, not the run command). 'Full CIDER-LM' = all true.",
+  "dataset": "data/ontology_en_de_hard.json",
+  "model": "sentence-transformers/LaBSE",
+  "threshold": 0.55,
+  "verbalization": true,
+  "fine_tuning": true,
+  "type_constraints": true,
+  "mutual_top_k": false,
+  "hermit_reasoning": true,
+  "top_k": 2,
+  "fine_tune_epochs": 8,
+  "fine_tune_lr": 2e-05
+}
