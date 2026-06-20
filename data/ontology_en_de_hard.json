@@ -1,0 +1,517 @@
+{
+  "description": "Harder OAEI-MultiFarm-style EN/DE ontology with near-synonym distractors, structural divergence, lexical gaps and metadata sparsity.",
+  "source_lang": "en",
+  "target_lang": "de",
+  "source_entities": [
+    {
+      "id": "en:University",
+      "label": "University",
+      "parent": "EducationalInstitution",
+      "comment": "An institution of higher education that awards academic degrees.",
+      "grandparent": "Institution"
+    },
+    {
+      "id": "en:School",
+      "label": "School",
+      "parent": "EducationalInstitution",
+      "comment": "An institution where children receive primary or secondary education.",
+      "grandparent": "Institution"
+    },
+    {
+      "id": "en:Hospital",
+      "label": "Hospital",
+      "parent": "HealthInstitution",
+      "comment": "An institution providing medical and surgical treatment to patients.",
+      "grandparent": "Institution"
+    },
+    {
+      "id": "en:Library",
+      "label": "Library",
+      "parent": "CulturalInstitution",
+      "comment": "A collection of books and resources available for reading or borrowing.",
+      "grandparent": "Institution"
+    },
+    {
+      "id": "en:Museum",
+      "label": "Museum",
+      "parent": "CulturalInstitution",
+      "comment": "A building where objects of historical or artistic interest are exhibited.",
+      "grandparent": "Institution"
+    },
+    {
+      "id": "en:River",
+      "label": "River",
+      "parent": "BodyOfWater",
+      "comment": "A large natural stream of water flowing toward an ocean, lake, or sea.",
+      "grandparent": "NaturalPlace"
+    },
+    {
+      "id": "en:Lake",
+      "label": "Lake",
+      "parent": "BodyOfWater",
+      "comment": "A large body of water surrounded by land.",
+      "grandparent": "NaturalPlace"
+    },
+    {
+      "id": "en:Mountain",
+      "label": "Mountain",
+      "parent": "Landform",
+      "comment": "A large natural elevation of the earth's surface rising abruptly.",
+      "grandparent": "NaturalPlace"
+    },
+    {
+      "id": "en:Airport",
+      "label": "Airport",
+      "parent": "TransportFacility",
+      "comment": "A complex of runways and buildings for the takeoff and landing of aircraft.",
+      "grandparent": "Infrastructure"
+    },
+    {
+      "id": "en:Station",
+      "label": "Station",
+      "parent": "TransportFacility",
+      "comment": "A stopping place for trains where passengers board and alight.",
+      "grandparent": "Infrastructure"
+    },
+    {
+      "id": "en:Company",
+      "label": "Company",
+      "parent": "Organisation",
+      "comment": "A commercial business that produces or sells goods or services.",
+      "grandparent": "Agent"
+    },
+    {
+      "id": "en:Bank",
+      "label": "Bank",
+      "parent": "Organisation",
+      "comment": "A financial institution that accepts deposits and provides loans.",
+      "grandparent": "Agent"
+    },
+    {
+      "id": "en:Newspaper",
+      "label": "Newspaper",
+      "parent": "PublishedWork",
+      "comment": "A printed publication containing news, articles, and advertisements.",
+      "grandparent": "Work"
+    },
+    {
+      "id": "en:Book",
+      "label": "Book",
+      "parent": "PublishedWork",
+      "comment": "A written or printed work consisting of bound pages.",
+      "grandparent": "Work"
+    },
+    {
+      "id": "en:Film",
+      "label": "Film",
+      "parent": "Work",
+      "comment": "A story recorded as moving images shown in a cinema or on television.",
+      "grandparent": ""
+    },
+    {
+      "id": "en:Song",
+      "label": "Song",
+      "parent": "Work",
+      "comment": "A short musical composition with words intended to be sung.",
+      "grandparent": ""
+    },
+    {
+      "id": "en:Painter",
+      "label": "Painter",
+      "parent": "Artist",
+      "comment": "An artist who creates pictures using paint.",
+      "grandparent": "Person"
+    },
+    {
+      "id": "en:Writer",
+      "label": "Writer",
+      "parent": "Artist",
+      "comment": "A person who writes books, stories, or articles as an occupation.",
+      "grandparent": "Person"
+    },
+    {
+      "id": "en:Scientist",
+      "label": "Scientist",
+      "parent": "Person",
+      "comment": "A person who studies the natural or physical world through research.",
+      "grandparent": "Agent"
+    },
+    {
+      "id": "en:Politician",
+      "label": "Politician",
+      "parent": "Person",
+      "comment": "A person active in party politics or holding elected office.",
+      "grandparent": "Agent"
+    },
+    {
+      "id": "en:City",
+      "label": "City",
+      "parent": "Settlement",
+      "comment": "A large and permanent human settlement with infrastructure.",
+      "grandparent": "Place"
+    },
+    {
+      "id": "en:Village",
+      "label": "Village",
+      "parent": "Settlement",
+      "comment": "A small settlement, usually in a rural area, smaller than a town.",
+      "grandparent": "Place"
+    },
+    {
+      "id": "en:Bridge",
+      "label": "Bridge",
+      "parent": "Structure",
+      "comment": "",
+      "grandparent": "Infrastructure"
+    },
+    {
+      "id": "en:Tower",
+      "label": "Tower",
+      "parent": "Structure",
+      "comment": "A tall narrow structure.",
+      "grandparent": "Infrastructure"
+    },
+    {
+      "id": "en:Stadium",
+      "label": "Stadium",
+      "parent": "SportsFacility",
+      "comment": "",
+      "grandparent": "Infrastructure"
+    },
+    {
+      "id": "en:College",
+      "label": "College",
+      "parent": "EducationalInstitution",
+      "comment": "An institution providing tertiary education, often vocational.",
+      "grandparent": "Institution"
+    },
+    {
+      "id": "en:Clinic",
+      "label": "Clinic",
+      "parent": "HealthInstitution",
+      "comment": "A small healthcare facility for outpatient medical treatment.",
+      "grandparent": "Institution"
+    },
+    {
+      "id": "en:Stream",
+      "label": "Stream",
+      "parent": "BodyOfWater",
+      "comment": "A small narrow river or brook flowing through the countryside.",
+      "grandparent": "NaturalPlace"
+    },
+    {
+      "id": "en:Journalist",
+      "label": "Journalist",
+      "parent": "Person",
+      "comment": "A person who writes news reports for newspapers or broadcasts.",
+      "grandparent": "Agent"
+    }
+  ],
+  "target_entities": [
+    {
+      "id": "de:Universität",
+      "label": "Universität",
+      "parent": "Organisation",
+      "comment": "Eine Einrichtung der höheren Bildung, die akademische Grade verleiht.",
+      "grandparent": "Agent"
+    },
+    {
+      "id": "de:Schule",
+      "label": "Schule",
+      "parent": "Bildungseinrichtung",
+      "comment": "Eine Einrichtung, in der Kinder Grund- oder Sekundarbildung erhalten.",
+      "grandparent": "Institution"
+    },
+    {
+      "id": "de:Krankenhaus",
+      "label": "Krankenhaus",
+      "parent": "Gesundheitseinrichtung",
+      "comment": "Eine Einrichtung, die Patienten medizinische und chirurgische Behandlung bietet.",
+      "grandparent": "Institution"
+    },
+    {
+      "id": "de:Bibliothek",
+      "label": "Bibliothek",
+      "parent": "Kultureinrichtung",
+      "comment": "Eine Sammlung von Büchern und Ressourcen zum Lesen oder Ausleihen.",
+      "grandparent": "Institution"
+    },
+    {
+      "id": "de:Museum",
+      "label": "Museum",
+      "parent": "Kultureinrichtung",
+      "comment": "Ein Gebäude, in dem Objekte von historischem oder künstlerischem Interesse ausgestellt werden.",
+      "grandparent": "Institution"
+    },
+    {
+      "id": "de:Fluss",
+      "label": "Fluss",
+      "parent": "Gewässer",
+      "comment": "Ein großer natürlicher Wasserlauf, der zu einem Meer, See oder Ozean fließt.",
+      "grandparent": "Naturraum"
+    },
+    {
+      "id": "de:See",
+      "label": "See",
+      "parent": "Gewässer",
+      "comment": "Ein großes von Land umgebenes Gewässer.",
+      "grandparent": "Naturraum"
+    },
+    {
+      "id": "de:Berg",
+      "label": "Berg",
+      "parent": "Gewässer",
+      "comment": "Eine große natürliche Erhebung der Erdoberfläche.",
+      "grandparent": "Naturraum"
+    },
+    {
+      "id": "de:Flughafen",
+      "label": "Flughafen",
+      "parent": "Verkehrsanlage",
+      "comment": "Eine Anlage für Start und Landung von Flugzeugen.",
+      "grandparent": "Infrastruktur"
+    },
+    {
+      "id": "de:Bahnhof",
+      "label": "Bahnhof",
+      "parent": "Verkehrsanlage",
+      "comment": "Ein Haltepunkt für Züge, an dem Fahrgäste ein- und aussteigen.",
+      "grandparent": "Infrastruktur"
+    },
+    {
+      "id": "de:Unternehmen",
+      "label": "Unternehmen",
+      "parent": "Organisation",
+      "comment": "Ein kommerzielles Geschäft, das Waren oder Dienstleistungen anbietet.",
+      "grandparent": "Agent"
+    },
+    {
+      "id": "de:Bank",
+      "label": "Bank",
+      "parent": "Organisation",
+      "comment": "Ein Finanzinstitut, das Einlagen annimmt und Kredite vergibt.",
+      "grandparent": "Agent"
+    },
+    {
+      "id": "de:Zeitung",
+      "label": "Zeitung",
+      "parent": "Druckwerk",
+      "comment": "Eine gedruckte Publikation mit Nachrichten, Artikeln und Werbung.",
+      "grandparent": "Werk"
+    },
+    {
+      "id": "de:Buch",
+      "label": "Buch",
+      "parent": "Druckwerk",
+      "comment": "Ein geschriebenes oder gedrucktes Werk aus gebundenen Seiten.",
+      "grandparent": "Werk"
+    },
+    {
+      "id": "de:Film",
+      "label": "Film",
+      "parent": "Werk",
+      "comment": "Eine als bewegte Bilder aufgezeichnete Geschichte für Kino oder Fernsehen.",
+      "grandparent": ""
+    },
+    {
+      "id": "de:Lied",
+      "label": "Lied",
+      "parent": "Werk",
+      "comment": "Eine kurze musikalische Komposition mit Text zum Singen.",
+      "grandparent": ""
+    },
+    {
+      "id": "de:Maler",
+      "label": "Maler",
+      "parent": "Person",
+      "comment": "Ein Künstler, der Bilder mit Farbe schafft.",
+      "grandparent": "Agent"
+    },
+    {
+      "id": "de:Schriftsteller",
+      "label": "Schriftsteller",
+      "parent": "Künstler",
+      "comment": "Eine Person, die beruflich Bücher, Geschichten oder Artikel schreibt.",
+      "grandparent": "Person"
+    },
+    {
+      "id": "de:Wissenschaftler",
+      "label": "Wissenschaftler",
+      "parent": "Person",
+      "comment": "Eine Person, die die natürliche Welt durch Forschung untersucht.",
+      "grandparent": "Agent"
+    },
+    {
+      "id": "de:Politiker",
+      "label": "Politiker",
+      "parent": "Person",
+      "comment": "Eine Person, die in der Parteipolitik aktiv ist oder ein Amt innehat.",
+      "grandparent": "Agent"
+    },
+    {
+      "id": "de:Stadt",
+      "label": "Stadt",
+      "parent": "Siedlung",
+      "comment": "Eine große und dauerhafte menschliche Siedlung mit Infrastruktur.",
+      "grandparent": "Ort"
+    },
+    {
+      "id": "de:Dorf",
+      "label": "Dorf",
+      "parent": "Siedlung",
+      "comment": "Eine kleine Siedlung, meist ländlich, kleiner als eine Stadt.",
+      "grandparent": "Ort"
+    },
+    {
+      "id": "de:Brücke",
+      "label": "Brücke",
+      "parent": "Bauwerk",
+      "comment": "",
+      "grandparent": "Infrastruktur"
+    },
+    {
+      "id": "de:Turm",
+      "label": "Turm",
+      "parent": "Bauwerk",
+      "comment": "Ein hohes schmales Bauwerk.",
+      "grandparent": "Infrastruktur"
+    },
+    {
+      "id": "de:Stadion",
+      "label": "Stadion",
+      "parent": "Sportanlage",
+      "comment": "",
+      "grandparent": "Infrastruktur"
+    },
+    {
+      "id": "de:Hochschule",
+      "label": "Hochschule",
+      "parent": "Bildungseinrichtung",
+      "comment": "Eine Einrichtung der tertiären Bildung, oft berufsbezogen.",
+      "grandparent": "Institution"
+    },
+    {
+      "id": "de:Klinik",
+      "label": "Klinik",
+      "parent": "Gesundheitseinrichtung",
+      "comment": "Eine kleine Gesundheitseinrichtung für ambulante Behandlung.",
+      "grandparent": "Institution"
+    },
+    {
+      "id": "de:Bach",
+      "label": "Bach",
+      "parent": "Gewässer",
+      "comment": "Ein kleiner schmaler Wasserlauf, der durch die Landschaft fließt.",
+      "grandparent": "Naturraum"
+    },
+    {
+      "id": "de:Journalist",
+      "label": "Journalist",
+      "parent": "Person",
+      "comment": "Eine Person, die Nachrichtenberichte für Zeitungen schreibt.",
+      "grandparent": "Agent"
+    }
+  ],
+  "reference_alignment": [
+    [
+      "en:University",
+      "de:Universität"
+    ],
+    [
+      "en:School",
+      "de:Schule"
+    ],
+    [
+      "en:Hospital",
+      "de:Krankenhaus"
+    ],
+    [
+      "en:Library",
+      "de:Bibliothek"
+    ],
+    [
+      "en:Museum",
+      "de:Museum"
+    ],
+    [
+      "en:River",
+      "de:Fluss"
+    ],
+    [
+      "en:Lake",
+      "de:See"
+    ],
+    [
+      "en:Mountain",
+      "de:Berg"
+    ],
+    [
+      "en:Airport",
+      "de:Flughafen"
+    ],
+    [
+      "en:Station",
+      "de:Bahnhof"
+    ],
+    [
+      "en:Company",
+      "de:Unternehmen"
+    ],
+    [
+      "en:Bank",
+      "de:Bank"
+    ],
+    [
+      "en:Newspaper",
+      "de:Zeitung"
+    ],
+    [
+      "en:Book",
+      "de:Buch"
+    ],
+    [
+      "en:Film",
+      "de:Film"
+    ],
+    [
+      "en:Song",
+      "de:Lied"
+    ],
+    [
+      "en:Painter",
+      "de:Maler"
+    ],
+    [
+      "en:Writer",
+      "de:Schriftsteller"
+    ],
+    [
+      "en:Scientist",
+      "de:Wissenschaftler"
+    ],
+    [
+      "en:Politician",
+      "de:Politiker"
+    ],
+    [
+      "en:City",
+      "de:Stadt"
+    ],
+    [
+      "en:Village",
+      "de:Dorf"
+    ],
+    [
+      "en:Bridge",
+      "de:Brücke"
+    ],
+    [
+      "en:Tower",
+      "de:Turm"
+    ],
+    [
+      "en:Stadium",
+      "de:Stadion"
+    ]
+  ]
+}
