@@ -13,3 +13,6 @@ python data/build_ontology.py
 
 echo "== Running alignment pipeline =="
 python align.py
+
+echo "== Rendering charts =="
+python make_charts.py

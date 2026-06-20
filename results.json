@@ -1,0 +1,28 @@
+{
+  "_comment": "Aggregated results from the reproduction runs (arXiv:2601.00814). Numbers collected from each experiment's metrics.json artifact.",
+  "main_claim": {
+    "CIDER-LM (Full, LaBSE)": {"precision": 0.85, "recall": 0.92, "f1": 0.885},
+    "String Match (baseline)": {"precision": 0.50, "recall": 0.24, "f1": 0.324}
+  },
+  "ablation_labse": {
+    "Full CIDER-LM":      {"precision": 0.85, "recall": 0.92, "f1": 0.885},
+    "- Verbalization":    {"precision": 0.88, "recall": 0.92, "f1": 0.902},
+    "- Fine-tuning":      {"precision": 0.85, "recall": 0.92, "f1": 0.885},
+    "- Type Constraints": {"precision": 0.86, "recall": 1.00, "f1": 0.926},
+    "- Mutual Top-K":     {"precision": 0.85, "recall": 0.92, "f1": 0.885},
+    "- HermiT Reasoning": {"precision": 0.85, "recall": 0.92, "f1": 0.885}
+  },
+  "ablation_distiluse": {
+    "Full (weak enc)":    {"precision": 0.85, "recall": 0.92, "f1": 0.885},
+    "- Verbalization":    {"precision": 0.88, "recall": 0.92, "f1": 0.902},
+    "- Fine-tuning":      {"precision": 0.85, "recall": 0.92, "f1": 0.885},
+    "- HermiT Reasoning": {"precision": 0.85, "recall": 0.92, "f1": 0.885}
+  },
+  "paper_table1_en_de": {
+    "String Match": {"precision": 0.42, "recall": 0.38, "f1": 0.40},
+    "MTransE":      {"precision": 0.51, "recall": 0.45, "f1": 0.48},
+    "LogMap":       {"precision": 0.58, "recall": 0.52, "f1": 0.55},
+    "BERT-INT":     {"precision": 0.63, "recall": 0.59, "f1": 0.61},
+    "CIDER-LM":     {"precision": 0.65, "recall": 0.78, "f1": 0.71}
+  }
+}
