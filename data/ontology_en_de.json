@@ -1,0 +1,47 @@
+{
+  "description": "Minimal bilingual (EN/DE) ontology pair modeled after an OAEI-MultiFarm-style cross-lingual class-matching task. Each entity carries a label, a parent class, and a short comment, mirroring the labels/comments/structural relations the paper extracts from RDF/OWL. The reference alignment lists the gold equivalent (en_id, de_id) pairs.",
+  "source_lang": "en",
+  "target_lang": "de",
+  "source_entities": [
+    {"id": "en:University",      "label": "University",            "parent": "EducationalInstitution", "comment": "An institution of higher education that awards academic degrees."},
+    {"id": "en:School",          "label": "School",                "parent": "EducationalInstitution", "comment": "An institution where children receive primary or secondary education."},
+    {"id": "en:Hospital",        "label": "Hospital",              "parent": "HealthInstitution",      "comment": "An institution providing medical and surgical treatment to patients."},
+    {"id": "en:Library",         "label": "Library",               "parent": "CulturalInstitution",    "comment": "A building or room containing collections of books for reading or borrowing."},
+    {"id": "en:Museum",          "label": "Museum",                "parent": "CulturalInstitution",    "comment": "A building where objects of historical or artistic interest are exhibited."},
+    {"id": "en:River",           "label": "River",                 "parent": "BodyOfWater",            "comment": "A large natural stream of water flowing toward an ocean, lake, or sea."},
+    {"id": "en:Mountain",        "label": "Mountain",              "parent": "Landform",               "comment": "A large natural elevation of the earth's surface rising abruptly from the surrounding level."},
+    {"id": "en:Airport",         "label": "Airport",               "parent": "TransportFacility",      "comment": "A complex of runways and buildings for the takeoff and landing of aircraft."},
+    {"id": "en:Company",         "label": "Company",               "parent": "Organisation",           "comment": "A commercial business that produces or sells goods or services."},
+    {"id": "en:Newspaper",       "label": "Newspaper",             "parent": "PublishedWork",          "comment": "A printed publication containing news, articles, and advertisements."},
+    {"id": "en:Film",            "label": "Film",                  "parent": "Work",                   "comment": "A story or event recorded as moving images shown in a cinema or on television."},
+    {"id": "en:Painter",         "label": "Painter",               "parent": "Artist",                 "comment": "An artist who creates pictures using paint."}
+  ],
+  "target_entities": [
+    {"id": "de:Universitaet",    "label": "Universit\u00e4t",      "parent": "Bildungseinrichtung",    "comment": "Eine Einrichtung der h\u00f6heren Bildung, die akademische Grade verleiht."},
+    {"id": "de:Schule",          "label": "Schule",                "parent": "Bildungseinrichtung",    "comment": "Eine Einrichtung, in der Kinder Grund- oder Sekundarbildung erhalten."},
+    {"id": "de:Krankenhaus",     "label": "Krankenhaus",           "parent": "Gesundheitseinrichtung", "comment": "Eine Einrichtung, die Patienten medizinische und chirurgische Behandlung bietet."},
+    {"id": "de:Bibliothek",      "label": "Bibliothek",            "parent": "Kultureinrichtung",      "comment": "Ein Geb\u00e4ude oder Raum mit Sammlungen von B\u00fcchern zum Lesen oder Ausleihen."},
+    {"id": "de:Museum",          "label": "Museum",                "parent": "Kultureinrichtung",      "comment": "Ein Geb\u00e4ude, in dem Objekte von historischem oder k\u00fcnstlerischem Interesse ausgestellt werden."},
+    {"id": "de:Fluss",           "label": "Fluss",                 "parent": "Gew\u00e4sser",          "comment": "Ein gro\u00dfer nat\u00fcrlicher Wasserlauf, der zu einem Meer, See oder Ozean flie\u00dft."},
+    {"id": "de:Berg",            "label": "Berg",                  "parent": "Landform",               "comment": "Eine gro\u00dfe nat\u00fcrliche Erhebung der Erdoberfl\u00e4che, die sich abrupt aus der Umgebung erhebt."},
+    {"id": "de:Flughafen",       "label": "Flughafen",             "parent": "Verkehrsanlage",         "comment": "Eine Anlage aus Start- und Landebahnen und Geb\u00e4uden f\u00fcr Start und Landung von Flugzeugen."},
+    {"id": "de:Unternehmen",     "label": "Unternehmen",           "parent": "Organisation",           "comment": "Ein kommerzielles Gesch\u00e4ft, das Waren oder Dienstleistungen herstellt oder verkauft."},
+    {"id": "de:Zeitung",         "label": "Zeitung",               "parent": "Druckwerk",              "comment": "Eine gedruckte Publikation mit Nachrichten, Artikeln und Werbung."},
+    {"id": "de:Film",            "label": "Film",                  "parent": "Werk",                   "comment": "Eine Geschichte oder ein Ereignis, aufgezeichnet als bewegte Bilder im Kino oder Fernsehen."},
+    {"id": "de:Maler",           "label": "Maler",                 "parent": "K\u00fcnstler",          "comment": "Ein K\u00fcnstler, der Bilder mit Farbe schafft."}
+  ],
+  "reference_alignment": [
+    ["en:University", "de:Universitaet"],
+    ["en:School",     "de:Schule"],
+    ["en:Hospital",   "de:Krankenhaus"],
+    ["en:Library",    "de:Bibliothek"],
+    ["en:Museum",     "de:Museum"],
+    ["en:River",      "de:Fluss"],
+    ["en:Mountain",   "de:Berg"],
+    ["en:Airport",    "de:Flughafen"],
+    ["en:Company",    "de:Unternehmen"],
+    ["en:Newspaper",  "de:Zeitung"],
+    ["en:Film",       "de:Film"],
+    ["en:Painter",    "de:Maler"]
+  ]
+}
